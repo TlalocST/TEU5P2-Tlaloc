@@ -67,7 +67,7 @@
       <section class="esquemaProblema">
         <h2>Esquema</h2>
         <div class="centrar-imagen">
-            <img class="imgProblema" src="images/cavendish_esquema.png" alt="Esquema Balanza Cavendish"/> 
+            <img class="imgProblema" src="images/problema16.png" alt="Esquema Balanza Cavendish"/> 
         </div>
       </section>
 
