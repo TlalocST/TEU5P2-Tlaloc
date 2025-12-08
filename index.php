@@ -38,7 +38,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Experimento Cavendish PHP</title>
-    <link rel="stylesheet" href="estilos/estilos.css"/>
+    <link rel="stylesheet" href="css/stem.css"/>
     <link href="https://fonts.googleapis.com/css?family=Comfortaa|Rambla" rel="stylesheet">
 </head>
 <body>
